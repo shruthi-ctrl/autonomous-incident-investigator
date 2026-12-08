@@ -1,0 +1,3 @@
+TypeError: Cannot read properties of undefined (reading 'name')
+    at getDisplayName (/app/src/user.js:10:22)
+    at Layer.handle [as handle_request] (/app/node_modules/express/lib/router/layer.js:95:5)

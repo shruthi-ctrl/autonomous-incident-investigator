@@ -1,0 +1,1 @@
+Customers are charged wrong totals at checkout. A 100.00 purchase with 20% tax shows 0.2 + 0.2*100 = 20.2 instead of 120. No exception is thrown.

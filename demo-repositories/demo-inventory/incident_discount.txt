@@ -1,0 +1,1 @@
+A 20% discount on a 50.00 item produces 10.00 at checkout instead of 40.00. No exception is thrown.

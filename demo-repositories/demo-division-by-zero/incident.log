@@ -1,0 +1,7 @@
+2026-11-02 09:14:03 ERROR reporting job failed
+Traceback (most recent call last):
+  File "app/report.py", line 6, in build_report
+    report[name] = average(scores)
+  File "app/stats.py", line 6, in average
+    return sum(values) / len(values)
+ZeroDivisionError: division by zero

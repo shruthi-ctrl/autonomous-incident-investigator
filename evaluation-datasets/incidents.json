@@ -1,0 +1,328 @@
+[
+  {
+    "id": "EVAL-001",
+    "repo": "demo-division-by-zero",
+    "log_file": "incident.log",
+    "description": "Nightly report job crashes for classes with no scores",
+    "expected": {
+      "file": "app/stats.py",
+      "function": "average",
+      "category": "arithmetic"
+    },
+    "keywords": [
+      "empty",
+      "zero",
+      "len"
+    ]
+  },
+  {
+    "id": "EVAL-002",
+    "repo": "demo-auth-service",
+    "log_file": "incident_env.log",
+    "description": "Auth service fails to start in the new environment",
+    "expected": {
+      "file": "app/config.py",
+      "function": "get_secret_key",
+      "category": "missing_key"
+    },
+    "keywords": [
+      "secret_key",
+      "environ",
+      "environment"
+    ]
+  },
+  {
+    "id": "EVAL-003",
+    "repo": "demo-auth-service",
+    "log_file": "incident_index.log",
+    "description": "Profile page returns 500 when loading last login time",
+    "expected": {
+      "file": "app/auth.py",
+      "function": "last_login",
+      "category": "index_out_of_range"
+    },
+    "keywords": [
+      "len(history)",
+      "index",
+      "off-by-one",
+      "last"
+    ]
+  },
+  {
+    "id": "EVAL-004",
+    "repo": "demo-auth-service",
+    "log_file": "incident_auth.txt",
+    "description": "Unknown users can log in with any password",
+    "expected": {
+      "file": "app/auth.py",
+      "function": "verify_login",
+      "category": "unknown"
+    },
+    "keywords": [
+      "none",
+      "unknown",
+      "and"
+    ]
+  },
+  {
+    "id": "EVAL-005",
+    "repo": "demo-js-api",
+    "log_file": "incident_null.log",
+    "description": "GET /users/2 crashes with a TypeError",
+    "expected": {
+      "file": "src/user.js",
+      "function": "getDisplayName",
+      "category": "null_or_missing_attribute"
+    },
+    "keywords": [
+      "profile",
+      "missing",
+      "undefined"
+    ]
+  },
+  {
+    "id": "EVAL-006",
+    "repo": "demo-js-api",
+    "log_file": "incident_args.txt",
+    "description": "Customers are charged wrong totals at checkout",
+    "expected": {
+      "file": "src/client.js",
+      "function": "checkout",
+      "category": "unknown"
+    },
+    "keywords": [
+      "argument",
+      "order",
+      "swapped"
+    ]
+  },
+  {
+    "id": "EVAL-007",
+    "repo": "demo-division-by-zero",
+    "log_file": "incident_percentage.log",
+    "description": "Completion-rate widget crashes when no tasks exist",
+    "expected": {
+      "file": "app/stats.py",
+      "function": "percentage",
+      "category": "arithmetic"
+    },
+    "keywords": [
+      "zero",
+      "empty",
+      "total"
+    ]
+  },
+  {
+    "id": "EVAL-008",
+    "repo": "demo-db-service",
+    "log_file": "incident_conn.log",
+    "description": "Service cannot reach the database after moving to Docker",
+    "expected": {
+      "file": "app/db.py",
+      "function": "get_connection",
+      "category": "connection"
+    },
+    "keywords": [
+      "localhost",
+      "host",
+      "docker"
+    ]
+  },
+  {
+    "id": "EVAL-009",
+    "repo": "demo-db-service",
+    "log_file": "incident_dep.log",
+    "description": "Config export job fails on startup in production",
+    "expected": {
+      "file": "app/export.py",
+      "function": null,
+      "category": "dependency"
+    },
+    "keywords": [
+      "yaml",
+      "dependency",
+      "requirements"
+    ]
+  },
+  {
+    "id": "EVAL-010",
+    "repo": "demo-db-service",
+    "log_file": "incident_none.log",
+    "description": "Email lookup crashes for unknown user ids",
+    "expected": {
+      "file": "app/users.py",
+      "function": "get_email",
+      "category": "type_or_argument"
+    },
+    "keywords": [
+      "none",
+      "not found",
+      "missing"
+    ]
+  },
+  {
+    "id": "EVAL-011",
+    "repo": "demo-db-service",
+    "log_file": "incident_paging.txt",
+    "description": "First page of user list is empty",
+    "expected": {
+      "file": "app/paging.py",
+      "function": "paginate",
+      "category": "unknown"
+    },
+    "keywords": [
+      "page",
+      "start",
+      "1-based",
+      "off-by-one"
+    ]
+  },
+  {
+    "id": "EVAL-012",
+    "repo": "demo-inventory",
+    "log_file": "incident_args.log",
+    "description": "Processing a return raises KeyError",
+    "expected": {
+      "file": "app/orders.py",
+      "function": "process_return",
+      "category": "missing_key"
+    },
+    "keywords": [
+      "swap",
+      "order",
+      "argument",
+      "reversed"
+    ]
+  },
+  {
+    "id": "EVAL-013",
+    "repo": "demo-inventory",
+    "log_file": "incident_find.log",
+    "description": "Item lookup crashes when the item is missing",
+    "expected": {
+      "file": "app/inventory.py",
+      "function": "find_item",
+      "category": "index_out_of_range"
+    },
+    "keywords": [
+      "len(items)",
+      "range",
+      "off-by-one",
+      "+ 1"
+    ]
+  },
+  {
+    "id": "EVAL-014",
+    "repo": "demo-inventory",
+    "log_file": "incident_parse.log",
+    "description": "Quantity field crashes on empty input",
+    "expected": {
+      "file": "app/inventory.py",
+      "function": "parse_quantity",
+      "category": "invalid_value"
+    },
+    "keywords": [
+      "empty",
+      "validat",
+      "int("
+    ]
+  },
+  {
+    "id": "EVAL-015",
+    "repo": "demo-inventory",
+    "log_file": "incident_discount.txt",
+    "description": "Discounted prices are far too low",
+    "expected": {
+      "file": "app/inventory.py",
+      "function": "apply_discount",
+      "category": "unknown"
+    },
+    "keywords": [
+      "percent",
+      "100",
+      "1 -"
+    ]
+  },
+  {
+    "id": "EVAL-016",
+    "repo": "demo-js-orders",
+    "log_file": "incident_json.log",
+    "description": "Orders page crashes when the API returns an error page",
+    "expected": {
+      "file": "src/api.js",
+      "function": "fetchJson",
+      "category": "unknown"
+    },
+    "keywords": [
+      "res.ok",
+      "status",
+      "json",
+      "error"
+    ]
+  },
+  {
+    "id": "EVAL-017",
+    "repo": "demo-js-orders",
+    "log_file": "incident_reduce.log",
+    "description": "Cart page crashes for an empty cart",
+    "expected": {
+      "file": "src/cart.js",
+      "function": "getTotal",
+      "category": "type_or_argument"
+    },
+    "keywords": [
+      "initial",
+      "reduce",
+      "empty"
+    ]
+  },
+  {
+    "id": "EVAL-018",
+    "repo": "demo-js-orders",
+    "log_file": "incident_tofixed.log",
+    "description": "Price display crashes for string prices",
+    "expected": {
+      "file": "src/cart.js",
+      "function": "formatPrice",
+      "category": "type_or_argument"
+    },
+    "keywords": [
+      "string",
+      "tofixed",
+      "number"
+    ]
+  },
+  {
+    "id": "EVAL-019",
+    "repo": "demo-js-orders",
+    "log_file": "incident_env.log",
+    "description": "Server crashes on boot when API_URL is not set",
+    "expected": {
+      "file": "src/config.js",
+      "function": "apiBase",
+      "category": "null_or_missing_attribute"
+    },
+    "keywords": [
+      "api_url",
+      "undefined",
+      "env"
+    ]
+  },
+  {
+    "id": "EVAL-020",
+    "repo": "demo-js-orders",
+    "log_file": "incident_last.log",
+    "description": "Activity feed crashes when there are no events",
+    "expected": {
+      "file": "src/utils.js",
+      "function": "lastItem",
+      "category": "null_or_missing_attribute"
+    },
+    "keywords": [
+      "arr.length",
+      "index",
+      "last",
+      "undefined"
+    ]
+  }
+]

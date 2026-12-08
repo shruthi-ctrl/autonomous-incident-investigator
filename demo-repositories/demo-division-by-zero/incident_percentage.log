@@ -1,0 +1,5 @@
+2026-11-10 08:00:12 ERROR request failed
+Traceback (most recent call last):
+  File "app/stats.py", line 10, in percentage
+    return part / total * 100
+ZeroDivisionError: division by zero

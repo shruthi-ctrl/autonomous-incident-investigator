@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+data/
+.pytest_cache/
+.mypy_cache/
+*.log
+*.backup
+*.bak
+*.zip
+.coverage
+htmlcov/
+coverage/
+evaluation-results/
+.vscode/
+.idea/
+*.pem
+*.key
+# Preserve demo incident logs required by tests
+!demo-repositories/**/*.log

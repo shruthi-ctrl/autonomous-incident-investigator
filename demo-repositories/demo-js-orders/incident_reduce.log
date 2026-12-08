@@ -1,0 +1,3 @@
+TypeError: Reduce of empty array with no initial value
+    at getTotal (/app/src/cart.js:2:35)
+    at Layer.handle [as handle_request] (/app/node_modules/express/lib/router/layer.js:95:5)

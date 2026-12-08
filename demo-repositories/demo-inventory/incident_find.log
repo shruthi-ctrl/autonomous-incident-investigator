@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "app/inventory.py", line 16, in find_item
+    if items[i]["name"] == name:
+IndexError: list index out of range

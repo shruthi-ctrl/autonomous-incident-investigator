@@ -1,0 +1,3 @@
+SyntaxError: Unexpected token '<', "<!DOCTYPE "... is not valid JSON
+    at fetchJson (/app/src/api.js:3:3)
+    at Layer.handle [as handle_request] (/app/node_modules/express/lib/router/layer.js:95:5)

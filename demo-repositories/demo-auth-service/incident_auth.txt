@@ -1,0 +1,1 @@
+Security report: a user named "mallory" who does not exist in our system was able to log in with any password. No error is logged, login just succeeds.

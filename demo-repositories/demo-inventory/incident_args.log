@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "app/orders.py", line 6, in process_return
+    return restock(qty, item)
+  File "app/inventory.py", line 5, in restock
+    STOCK[item] += qty
+KeyError: 3

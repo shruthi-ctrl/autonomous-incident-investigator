@@ -1,0 +1,5 @@
+2026-11-11 14:22:09 ERROR request failed
+Traceback (most recent call last):
+  File "app/db.py", line 10, in get_connection
+    return socket.create_connection((DB_HOST, DB_PORT), timeout=2)
+ConnectionRefusedError: [Errno 111] Connection refused

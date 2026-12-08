@@ -1,0 +1,7 @@
+2026-11-05T11:02:41Z ERROR service failed to start
+Traceback (most recent call last):
+  File "app/main.py", line 3, in <module>
+    key = get_secret_key()
+  File "app/config.py", line 5, in get_secret_key
+    return os.environ["SECRET_KEY"]
+KeyError: 'SECRET_KEY'

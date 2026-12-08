@@ -1,0 +1,3 @@
+TypeError: Cannot read properties of undefined (reading 'trim')
+    at apiBase (/app/src/config.js:2:10)
+    at Layer.handle [as handle_request] (/app/node_modules/express/lib/router/layer.js:95:5)

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "app/users.py", line 11, in get_email
+    return find_user(user_id)["email"]
+TypeError: 'NoneType' object is not subscriptable

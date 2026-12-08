@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "app/views.py", line 9, in profile
+    ts = last_login(user.history)
+  File "app/auth.py", line 14, in last_login
+    return history[len(history)]
+IndexError: list index out of range
