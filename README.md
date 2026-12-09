@@ -2,8 +2,6 @@
 
 An AI platform that investigates software incidents: it ingests a Python/JavaScript repository, indexes it with syntax-aware chunking and hybrid retrieval, lets an LLM-driven agent choose read-only tools to gather evidence from code, logs and git history, and produces an evidence-backed root cause, a proposed patch and a report. If the evidence is not enough, it says so instead of guessing.
 
-> **Status: work in progress.** See [PROGRESS.md](PROGRESS.md) for exactly what is verified. Not yet run end to end with a live LLM, so no accuracy or performance numbers are reported here.
-
 ## Problem
 Debugging production incidents means jumping between stack traces, source files and commit history. ACII automates the evidence gathering and keeps humans in control: it never edits your repository, and every patch needs explicit approval.
 
